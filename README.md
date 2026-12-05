@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=38&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=GTA+6+VICE+CITY+PC+PORT%3BWINDOWS+PORTING+CONCEPTS%3BGRAPHICS+%2B+INPUT+RESEARCH" width="100%" alt="GTA 6 Vice City PC Port · Windows porting concepts · Graphics and input research" /></p>
 
 <p align="center">
-  <a href="https://gitapp.click/app/gta-6-port"><img src="https://img.shields.io/badge/Download-GTA%206%20PC%20Port-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download: GTA 6 PC Port page" /></a>
+  <a href="https://gitapp.best/app/gta-6-port"><img src="https://img.shields.io/badge/Download-GTA%206%20PC%20Port-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download: GTA 6 PC Port page" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
 </p>
@@ -61,7 +61,7 @@ These describe the project's general target environment, not official game requi
 
 ## Package
 
-1. Open the [download page](https://gitapp.click/app/gta-6-port) and download the available archive.
+1. Open the [download page](https://gitapp.best/app/gta-6-port) and download the available archive.
 2. Extract the archive and provide its password when requested.
 3. Read the included documentation and follow the instructions for the particular build.
 
@@ -74,7 +74,7 @@ The project is unofficial and should not be assumed to contain a complete, worki
 ```
 
 <p align="center">
-  <a href="https://gitapp.click/app/gta-6-port"><img src="https://img.shields.io/badge/Download-GTA%206%20PC%20Port-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download: GTA 6 PC Port page" /></a>
+  <a href="https://gitapp.best/app/gta-6-port"><img src="https://img.shields.io/badge/Download-GTA%206%20PC%20Port-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download: GTA 6 PC Port page" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
 </p>
